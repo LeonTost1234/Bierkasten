@@ -4,9 +4,9 @@ from tkinter import ttk, messagebox
 class WährungsumrechnerApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("Währungsumrechner")
+        self.root.title("Währungsumrechner 😜")
         self.root.geometry("600x400")
-        self.root.configure(bg="#f0f0f0")
+        self.root.configure(bg="#ff6faa")
         
         # Wechselkurse (relativ zu Euro)
         self.wechselkurse = {
@@ -17,7 +17,7 @@ class WährungsumrechnerApp:
         }
         
         # Haupttitel
-        titel = tk.Label(root, text="Währungsumrechner", font=("Arial", 18, "bold"), bg="#f0f0f0")
+        titel = tk.Label(root, text="Währungsumrechner 😜", font=("Arial", 18, "bold"), bg="#f0f0f0")
         titel.pack(pady=15)
         
         # Eingabe-Frame
@@ -56,7 +56,7 @@ class WährungsumrechnerApp:
         button_frame.pack(pady=15)
         
         # Umrechnen-Button
-        umrechnen_btn = tk.Button(button_frame, text="Umrechnen", command=self.umrechnen, 
+        umrechnen_btn = tk.Button(button_frame, text="Umrechnen 💵", command=self.umrechnen, 
                                   font=("Arial", 12), bg="#4CAF50", fg="white", padx=20)
         umrechnen_btn.pack(side="left", padx=5)
         
